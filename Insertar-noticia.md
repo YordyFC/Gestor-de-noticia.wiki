@@ -1,0 +1,1 @@
+Insertar una nueva noticia en el sistema
